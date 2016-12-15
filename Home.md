@@ -2,8 +2,7 @@
 - 这个就是lua源码编译出来的解释器，可以直接输入Lua脚本查看结果的，效果图：
 
 ## runLua.exe
-- 这个是
-
+- 这个是专门加载执行Lua脚本的，使用方法如下，其中args是可选，也可以输入不定数量的参数。
 ```
 usage: LuaFile, [args]
 args will be passed to LuaFile
