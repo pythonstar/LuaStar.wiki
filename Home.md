@@ -1,0 +1,31 @@
+## lua.exe
+- 这个就是lua源码编译出来的解释器，可以直接输入Lua脚本查看结果的，效果图：
+
+## runLua.exe
+- 这个是
+
+```
+usage: LuaFile, [args]
+args will be passed to LuaFile
+```
+例如写一段测试用脚本test.lua，代码如下：
+```
+require'star'
+
+function main(p1,p2)
+	p1 = p1 or 'None'
+	p2 = p2 or 'None'
+	star.msgbox('input: '..p1..','..p2, 'Hello Lua!')
+	return 1
+end
+
+return main(...)
+```
+那么使用时可以是
+```
+runLua.exe test.lua
+runLua.exe test.lua 1
+runLua.exe test.lua 1 2
+runLua.exe test.lua 1 2 3
+```
+效果图：
